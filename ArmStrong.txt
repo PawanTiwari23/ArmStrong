@@ -1,3 +1,5 @@
+Class Armstrong
+{
 int n = 153, sum = 0, temp = n;
 
 while(n > 0) {
