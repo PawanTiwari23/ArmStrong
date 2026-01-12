@@ -1,0 +1,9 @@
+int n = 153, sum = 0, temp = n;
+
+while(n > 0) {
+    int digit = n % 10;
+    sum = sum + (digit * digit * digit); // Digit ka cube
+    n = n / 10;
+}
+
+if(temp == sum) System.out.println("Armstrong Number!");
