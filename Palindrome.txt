@@ -1,14 +1,19 @@
+Class Palindrome
+{
+public static covid main(String [] Tiwari)
+{
 String original = "MADAM";
 String reversed = "";
 
-// 1. Loop piche se shuru karenge
+
 for (int i = original.length() - 1; i >= 0; i--) {
-    reversed = reversed + original.charAt(i); // Ek-ek letter piche se uthayenge
+    reversed = reversed + original.charAt(i); /
 }
 
-// 2. Check karenge original aur reversed same hain ya nahi
+
 if (original.equalsIgnoreCase(reversed)) {
     System.out.println("It's a Palindrome!");
 } else {
     System.out.println("Not a Palindrome!");
 }
+}}
