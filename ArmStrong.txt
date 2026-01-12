@@ -1,5 +1,7 @@
 Class Armstrong
 {
+public static void main(String [] pawan)
+{
 int n = 153, sum = 0, temp = n;
 
 while(n > 0) {
@@ -8,4 +10,10 @@ while(n > 0) {
     n = n / 10;
 }
 
-if(temp == sum) System.out.println("Armstrong Number!");
+if(temp == sum)
+{
+ System.out.println("Armstrong Number!");
+} else{
+System.out.println("Not a Armstrong Number!");
+}
+}}
